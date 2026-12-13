@@ -30,3 +30,7 @@ Example plugins live in their own repositories.
 ## Documentation
 
 Installation, administration, plugins and contributing are explained in the **[documentation](https://github.com/Fream-Project/fream-doc/blob/main/README.md)**.
+
+## Social
+
+Join the [Matrix Space](https://matrix.to/#/#fream:matrix.org)
