@@ -32,3 +32,13 @@ Installation, administration, plugins and contributing are explained in the **[d
 ## Social
 
 Join the [Matrix Space](https://matrix.to/#/#fream:matrix.org)
+
+## Donate
+#### Monero:
+```text
+4ASDsMQjfAtPuTWecnLPC4eNMHm6jH36rGsC7ovUbrFndfUjJGhNnGLZ8uX8HFjmZN8eNMVbbv9ZS2FuzYDw346J7QPX9q8
+```
+#### Bitcoin:
+```text
+bc1qc7x9dw5mqjlx7v5yvasm9f9zuwgfh84ufn9jen
+```
