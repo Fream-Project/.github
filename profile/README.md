@@ -1,5 +1,3 @@
-> **Fream is in closed development and not public yet. The documentation is under construction.**
-
 <div align="center">
 
 # FREAM
