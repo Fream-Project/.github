@@ -33,6 +33,10 @@ Installation, administration, plugins and contributing are explained in the **[d
 
 Join the [Matrix Space](https://matrix.to/#/#fream:matrix.org)
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=fream-project/fream-client%2Cfream-project/fream-doc%2Cfream-project/fream-steam-emulator%2Cfream-project/fream-backend&type=date&legend=top-left)](https://www.star-history.com/?repos=fream-project%2Ffream-client%2Cfream-project%2Ffream-doc%2Cfream-project%2Ffream-steam-emulator%2Cfream-project%2Ffream-backend&type=timeline&legend=top-left)
+
 ## Donate
 #### Monero:
 ```text
