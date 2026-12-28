@@ -31,7 +31,7 @@ Installation, administration, plugins and contributing are explained in the **[d
 
 ## Social
 
-Join the [Matrix Space](https://matrix.to/#/#fream:matrix.org)
+Join the [Matrix Space](https://matrix.to/#/#fream:matrix.org) or [Subreddit](https://www.reddit.com/r/Fream)
 
 ## Star History
 
